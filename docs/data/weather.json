@@ -1,89 +1,13 @@
 {
-  "timestamp": "2026-12-01T16:56:33+0000",
+  "timestamp": "2026-12-01T17:27:31+0000",
   "locations": [
     {
       "name": "Palu",
-      "location": "Lolu",
-      "region": "Central Sulawesi",
-      "country": "Indonesia",
-      "temp_c": "27",
-      "feels_like_c": "30",
-      "humidity": "87",
-      "wind_speed_kmh": "6",
-      "wind_dir": "ESE",
-      "visibility_km": "10",
-      "pressure_mb": "1013",
-      "condition": "Partly Cloudy ",
-      "condition_code": "116",
-      "uv_index": "0",
-      "forecast": [
-        {
-          "date": "2026-12-01",
-          "max_temp": "32",
-          "min_temp": "26",
-          "condition": "Partly Cloudy ",
-          "sunrise": "05:45 AM",
-          "sunset": "05:55 PM"
-        },
-        {
-          "date": "2026-12-02",
-          "max_temp": "31",
-          "min_temp": "26",
-          "condition": "Partly Cloudy ",
-          "sunrise": "05:45 AM",
-          "sunset": "05:55 PM"
-        },
-        {
-          "date": "2026-12-03",
-          "max_temp": "30",
-          "min_temp": "26",
-          "condition": "Cloudy ",
-          "sunrise": "05:45 AM",
-          "sunset": "05:55 PM"
-        }
-      ]
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "name": "Yogyakarta",
-      "location": "Joho",
-      "region": "Daerah Istimewa Yogyakarta",
-      "country": "Indonesia",
-      "temp_c": "24",
-      "feels_like_c": "29",
-      "humidity": "96",
-      "wind_speed_kmh": "4",
-      "wind_dir": "W",
-      "visibility_km": "2",
-      "pressure_mb": "1015",
-      "condition": "Mist",
-      "condition_code": "143",
-      "uv_index": "0",
-      "forecast": [
-        {
-          "date": "2026-12-01",
-          "max_temp": "30",
-          "min_temp": "24",
-          "condition": "Mist",
-          "sunrise": "05:11 AM",
-          "sunset": "05:44 PM"
-        },
-        {
-          "date": "2026-12-02",
-          "max_temp": "30",
-          "min_temp": "24",
-          "condition": "Mist",
-          "sunrise": "05:11 AM",
-          "sunset": "05:44 PM"
-        },
-        {
-          "date": "2026-12-03",
-          "max_temp": "30",
-          "min_temp": "23",
-          "condition": "Patchy rain nearby",
-          "sunrise": "05:11 AM",
-          "sunset": "05:45 PM"
-        }
-      ]
+      "error": "HTTP Error 500: Internal Server Error"
     }
   ]
 }
