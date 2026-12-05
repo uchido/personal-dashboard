@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-05T01:01:28+0000",
+  "timestamp": "2026-12-05T01:32:30+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 65.0,
+    "percent": 76.2,
     "cores": 2,
     "load_avg": [
-      4.63,
-      3.49,
-      3.28
+      2.24,
+      2.83,
+      3.58
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 1.4,
-    "available": 4.5,
-    "used": 7.1,
-    "percent": 61.2
+    "free": 0.7,
+    "available": 4.2,
+    "used": 7.4,
+    "percent": 63.8
   },
   "disk": {
     "total": "193G",
@@ -26,10 +26,16 @@
   "uptime": {
     "days": 158,
     "hours": 13,
-    "minutes": 27,
-    "total_seconds": 13699635.59
+    "minutes": 58,
+    "total_seconds": 13701498.19
   },
   "top_processes": [
+    {
+      "user": "ubuntu",
+      "cpu": "112",
+      "mem": "0.0",
+      "command": "[node /home/ubun]"
+    },
     {
       "user": "ubuntu",
       "cpu": "100",
@@ -38,25 +44,19 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "75.0",
-      "mem": "0.3",
-      "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
+      "cpu": "30.4",
+      "mem": "1.8",
+      "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
     },
     {
       "user": "ubuntu",
-      "cpu": "32.5",
+      "cpu": "24.3",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
     {
       "user": "ubuntu",
-      "cpu": "30.4",
-      "mem": "1.7",
-      "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "18.7",
+      "cpu": "14.2",
       "mem": "0.1",
       "command": "python3 scripts/collect-vps.py"
     }
