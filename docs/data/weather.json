@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T22:43:31+0000",
+  "timestamp": "2026-12-05T23:14:30+0000",
   "locations": [
     {
       "name": "Palu",
@@ -9,10 +9,10 @@
       "temp_c": "25",
       "feels_like_c": "30",
       "humidity": "91",
-      "wind_speed_kmh": "4",
-      "wind_dir": "ESE",
+      "wind_speed_kmh": "5",
+      "wind_dir": "SE",
       "visibility_km": "10",
-      "pressure_mb": "1010",
+      "pressure_mb": "1011",
       "condition": "Patchy rain nearby",
       "condition_code": "176",
       "uv_index": "0",
