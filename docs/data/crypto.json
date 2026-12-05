@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-05T02:03:33+0000",
+  "timestamp": "2026-12-05T02:34:32+0000",
   "assets": [
     {
-      "price": 43291,
-      "price_idr": 795952065,
-      "change_24h": -17.58,
-      "change_24h_idr": -17.69,
+      "price": 43934,
+      "price_idr": 807770673,
+      "change_24h": -15.77,
+      "change_24h_idr": -15.98,
       "symbol": "BTC",
       "name": "Bitcoin"
     },
     {
-      "price": 3755.63,
-      "price_idr": 69051811,
-      "change_24h": 1.23,
-      "change_24h_idr": 1.09,
+      "price": 3754.62,
+      "price_idr": 69033210,
+      "change_24h": 1.58,
+      "change_24h_idr": 1.33,
       "symbol": "XAU",
       "name": "Gold"
     }

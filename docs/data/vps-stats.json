@@ -1,40 +1,40 @@
 {
-  "timestamp": "2026-12-05T02:03:32+0000",
+  "timestamp": "2026-12-05T02:34:31+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 78.9,
+    "percent": 84.2,
     "cores": 2,
     "load_avg": [
-      4.87,
-      3.72,
-      3.43
+      3.5,
+      3.79,
+      4.12
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 0.1,
-    "available": 3.6,
-    "used": 8.0,
-    "percent": 69.0
+    "free": 0.6,
+    "available": 3.8,
+    "used": 7.8,
+    "percent": 67.2
   },
   "disk": {
     "total": "193G",
     "used": "83G",
-    "available": "111G",
+    "available": "110G",
     "percent": "43%"
   },
   "uptime": {
     "days": 158,
-    "hours": 14,
-    "minutes": 29,
-    "total_seconds": 13703359.94
+    "hours": 15,
+    "minutes": 0,
+    "total_seconds": 13705219.33
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "114",
-      "mem": "0.4",
-      "command": "node /home/ubuntu/.npm-global/bin/9router"
+      "cpu": "100",
+      "mem": "0.0",
+      "command": "[node /home/ubun] <defunct>"
     },
     {
       "user": "ubuntu",
@@ -50,13 +50,13 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "24.1",
-      "mem": "5.1",
+      "cpu": "22.4",
+      "mem": "5.6",
       "command": "opencode run You are cloning an Awwwards Site of t"
     },
     {
       "user": "ubuntu",
-      "cpu": "20.4",
+      "cpu": "20.7",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     }
