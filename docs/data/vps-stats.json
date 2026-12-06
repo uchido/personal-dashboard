@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-06T06:59:28+0000",
+  "timestamp": "2026-12-06T07:30:28+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 80.0,
+    "percent": 84.2,
     "cores": 2,
     "load_avg": [
-      3.11,
-      2.95,
-      3.1
+      3.38,
+      2.96,
+      3.0
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 1.1,
+    "free": 1.2,
     "available": 4.6,
     "used": 7.0,
     "percent": 60.3
@@ -26,10 +26,16 @@
   "uptime": {
     "days": 159,
     "hours": 19,
-    "minutes": 25,
-    "total_seconds": 13807515.34
+    "minutes": 56,
+    "total_seconds": 13809376.04
   },
   "top_processes": [
+    {
+      "user": "ubuntu",
+      "cpu": "133",
+      "mem": "0.3",
+      "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
+    },
     {
       "user": "ubuntu",
       "cpu": "100",
@@ -38,21 +44,15 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "87.5",
-      "mem": "0.4",
-      "command": "node /home/ubuntu/.npm-global/bin/9router"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "35.1",
-      "mem": "0.7",
-      "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
-    },
-    {
-      "user": "ubuntu",
       "cpu": "30.4",
       "mem": "1.8",
       "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "29.8",
+      "mem": "0.7",
+      "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
     {
       "user": "ubuntu",
