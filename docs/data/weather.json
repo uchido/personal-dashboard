@@ -1,89 +1,13 @@
 {
-  "timestamp": "2026-12-07T03:39:36+0000",
+  "timestamp": "2026-12-07T04:11:06+0000",
   "locations": [
     {
       "name": "Palu",
-      "location": "Lolu",
-      "region": "Central Sulawesi",
-      "country": "Indonesia",
-      "temp_c": "31",
-      "feels_like_c": "36",
-      "humidity": "61",
-      "wind_speed_kmh": "6",
-      "wind_dir": "WNW",
-      "visibility_km": "10",
-      "pressure_mb": "1011",
-      "condition": "Patchy rain nearby",
-      "condition_code": "176",
-      "uv_index": "9",
-      "forecast": [
-        {
-          "date": "2026-12-07",
-          "max_temp": "32",
-          "min_temp": "26",
-          "condition": "Partly Cloudy ",
-          "sunrise": "05:47 AM",
-          "sunset": "05:57 PM"
-        },
-        {
-          "date": "2026-12-08",
-          "max_temp": "31",
-          "min_temp": "26",
-          "condition": "Cloudy ",
-          "sunrise": "05:47 AM",
-          "sunset": "05:58 PM"
-        },
-        {
-          "date": "2026-12-09",
-          "max_temp": "31",
-          "min_temp": "25",
-          "condition": "Partly Cloudy ",
-          "sunrise": "05:48 AM",
-          "sunset": "05:58 PM"
-        }
-      ]
+      "error": "The read operation timed out"
     },
     {
       "name": "Yogyakarta",
-      "location": "Joho",
-      "region": "Daerah Istimewa Yogyakarta",
-      "country": "Indonesia",
-      "temp_c": "30",
-      "feels_like_c": "34",
-      "humidity": "69",
-      "wind_speed_kmh": "5",
-      "wind_dir": "ENE",
-      "visibility_km": "10",
-      "pressure_mb": "1012",
-      "condition": "Patchy rain nearby",
-      "condition_code": "176",
-      "uv_index": "7",
-      "forecast": [
-        {
-          "date": "2026-12-07",
-          "max_temp": "31",
-          "min_temp": "24",
-          "condition": "Overcast ",
-          "sunrise": "05:13 AM",
-          "sunset": "05:47 PM"
-        },
-        {
-          "date": "2026-12-08",
-          "max_temp": "31",
-          "min_temp": "24",
-          "condition": "Light rain shower",
-          "sunrise": "05:13 AM",
-          "sunset": "05:47 PM"
-        },
-        {
-          "date": "2026-12-09",
-          "max_temp": "30",
-          "min_temp": "24",
-          "condition": "Mist",
-          "sunrise": "05:14 AM",
-          "sunset": "05:48 PM"
-        }
-      ]
+      "error": "The read operation timed out"
     }
   ]
 }
