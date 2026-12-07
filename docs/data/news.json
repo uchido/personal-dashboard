@@ -1,19 +1,27 @@
 {
-  "timestamp": "2026-12-07T22:15:31+0000",
+  "timestamp": "2026-12-07T22:46:31+0000",
   "articles": [
+    {
+      "title": "UK social media ban for under-16s to start on 26 May",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 22:30:03 GMT",
+      "description": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "source": "BBC News",
+      "category": "Global"
+    },
+    {
+      "title": "Watch: What we know about UK's under-16s social media ban",
+      "link": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 22:27:46 GMT",
+      "description": "The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.",
+      "source": "BBC News",
+      "category": "Global"
+    },
     {
       "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
       "link": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 17:46:32 GMT",
       "description": "It marks the Ukrainian president's first official audience with the Prince of Wales.",
-      "source": "BBC News",
-      "category": "Global"
-    },
-    {
-      "title": "Zelensky comes to UK with 'stark warning' on Russia",
-      "link": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 14:46:39 GMT",
-      "description": "It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.",
       "source": "BBC News",
       "category": "Global"
     },
@@ -26,12 +34,12 @@
       "category": "Global"
     },
     {
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 15:21:07 GMT",
-      "description": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "source": "BBC News",
-      "category": "Global"
+      "title": "Memperluas akses disabilitas, mewujudkan Indonesia inklusif",
+      "link": "https://www.antaranews.com/berita/5905495/memperluas-akses-disabilitas-mewujudkan-indonesia-inklusif",
+      "published": "Tue, 08 Dec 2026 05:26:05 +0700",
+      "description": "Jaminan hak penyandang disabilitas mulai diperkuat melalui Kartu Penyandang Disabilitas (KPD), konsesi layanan, dan ...",
+      "source": "Antara News",
+      "category": "Indonesia"
     },
     {
       "title": "Jasa Marga proyeksikan 3,1 juta kendaraan keluar Jakarta saat Nataru",
@@ -54,14 +62,6 @@
       "link": "https://www.antaranews.com/berita/5905483/jasa-marga-siapkan-strategi-atasi-kepadatan-tol-saat-nataru-2027",
       "published": "Tue, 08 Dec 2026 04:25:58 +0700",
       "description": "PT Jasa Marga (Persero) Tbk menyiapkan berbagai strategi pengelolaan lalu lintas jalan tol untuk menghadapi potensi ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "Menhub minta pemda mitigasi titik rawan bencana ganggu angkutan Nataru",
-      "link": "https://www.antaranews.com/berita/5905479/menhub-minta-pemda-mitigasi-titik-rawan-bencana-ganggu-angkutan-nataru",
-      "published": "Tue, 08 Dec 2026 04:09:59 +0700",
-      "description": "Menteri Perhubungan (Menhub) Dudy Purwagandhi meminta pemerintah daerah (pemda) memitigasi titik rawan bencana yang ...",
       "source": "Antara News",
       "category": "Indonesia"
     }
