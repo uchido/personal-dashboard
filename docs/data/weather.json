@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-07T13:59:31+0000",
+  "timestamp": "2026-12-07T14:30:31+0000",
   "locations": [
     {
       "name": "Palu",
       "location": "Lolu",
       "region": "Central Sulawesi",
       "country": "Indonesia",
-      "temp_c": "28",
-      "feels_like_c": "32",
-      "humidity": "83",
+      "temp_c": "27",
+      "feels_like_c": "30",
+      "humidity": "88",
       "wind_speed_kmh": "4",
-      "wind_dir": "N",
+      "wind_dir": "E",
       "visibility_km": "10",
-      "pressure_mb": "1010",
+      "pressure_mb": "1011",
       "condition": "Patchy rain nearby",
       "condition_code": "176",
       "uv_index": "0",
@@ -36,8 +36,8 @@
         {
           "date": "2026-12-09",
           "max_temp": "31",
-          "min_temp": "25",
-          "condition": "Partly Cloudy ",
+          "min_temp": "26",
+          "condition": "Cloudy ",
           "sunrise": "05:48 AM",
           "sunset": "05:58 PM"
         }
@@ -50,13 +50,13 @@
       "country": "Indonesia",
       "temp_c": "26",
       "feels_like_c": "30",
-      "humidity": "91",
+      "humidity": "94",
       "wind_speed_kmh": "4",
-      "wind_dir": "SE",
-      "visibility_km": "2",
-      "pressure_mb": "1010",
-      "condition": "Light drizzle",
-      "condition_code": "266",
+      "wind_dir": "WNW",
+      "visibility_km": "10",
+      "pressure_mb": "1012",
+      "condition": "Light rain shower",
+      "condition_code": "353",
       "uv_index": "0",
       "forecast": [
         {
@@ -70,7 +70,7 @@
         {
           "date": "2026-12-08",
           "max_temp": "31",
-          "min_temp": "25",
+          "min_temp": "24",
           "condition": "Mist",
           "sunrise": "05:13 AM",
           "sunset": "05:47 PM"
@@ -79,7 +79,7 @@
           "date": "2026-12-09",
           "max_temp": "30",
           "min_temp": "24",
-          "condition": "Mist",
+          "condition": "Patchy rain nearby",
           "sunrise": "05:14 AM",
           "sunset": "05:48 PM"
         }
