@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-07T06:14:32+0000",
+  "timestamp": "2026-12-07T06:45:31+0000",
   "locations": [
     {
       "name": "Palu",
-      "error": "Remote end closed connection without response"
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "name": "Yogyakarta",
-      "error": "<urlopen error [Errno 111] Connection refused>"
+      "error": "HTTP Error 500: Internal Server Error"
     }
   ]
 }
