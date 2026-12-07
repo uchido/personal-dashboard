@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-07T06:45:28+0000",
+  "timestamp": "2026-12-07T07:16:28+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 75.0,
+    "percent": 73.7,
     "cores": 2,
     "load_avg": [
-      3.26,
-      3.37,
-      3.25
+      3.43,
+      4.37,
+      4.22
     ]
   },
   "memory": {
@@ -26,19 +26,19 @@
   "uptime": {
     "days": 160,
     "hours": 19,
-    "minutes": 11,
-    "total_seconds": 13893075.72
+    "minutes": 42,
+    "total_seconds": 13894935.73
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "85.7",
+      "cpu": "88.8",
       "mem": "0.4",
-      "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
+      "command": "node /home/ubuntu/.npm-global/bin/9router"
     },
     {
       "user": "ubuntu",
-      "cpu": "32.6",
+      "cpu": "32.5",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
@@ -50,7 +50,7 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "20.0",
+      "cpu": "18.7",
       "mem": "0.1",
       "command": "python3 scripts/collect-vps.py"
     },
