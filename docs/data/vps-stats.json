@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-07T02:06:29+0000",
+  "timestamp": "2026-12-07T02:37:33+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 94.7,
+    "percent": 84.2,
     "cores": 2,
     "load_avg": [
-      3.75,
-      3.78,
-      3.49
+      4.12,
+      3.69,
+      3.59
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 0.4,
-    "available": 3.4,
-    "used": 8.2,
-    "percent": 70.7
+    "free": 0.5,
+    "available": 3.3,
+    "used": 8.3,
+    "percent": 71.6
   },
   "disk": {
     "total": "193G",
@@ -25,15 +25,15 @@
   },
   "uptime": {
     "days": 160,
-    "hours": 14,
-    "minutes": 32,
-    "total_seconds": 13876336.8
+    "hours": 15,
+    "minutes": 3,
+    "total_seconds": 13878200.4
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "66.6",
-      "mem": "0.3",
+      "cpu": "100",
+      "mem": "0.4",
       "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
     },
     {
@@ -44,21 +44,21 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "29.5",
+      "cpu": "18.7",
+      "mem": "0.1",
+      "command": "python3 scripts/collect-vps.py"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "17.8",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
     {
       "user": "ubuntu",
-      "cpu": "17.1",
-      "mem": "8.3",
+      "cpu": "14.4",
+      "mem": "9.0",
       "command": "opencode run You are cloning an Awwwards Site of t"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "16.6",
-      "mem": "0.1",
-      "command": "python3 scripts/collect-vps.py"
     }
   ]
 }
