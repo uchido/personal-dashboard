@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-08T04:27:28+0000",
+  "timestamp": "2026-12-08T04:58:33+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 84.2,
+    "percent": 80.0,
     "cores": 2,
     "load_avg": [
-      2.51,
       2.93,
-      3.09
+      2.9,
+      3.12
     ]
   },
   "memory": {
@@ -25,22 +25,16 @@
   },
   "uptime": {
     "days": 161,
-    "hours": 16,
-    "minutes": 53,
-    "total_seconds": 13971195.54
+    "hours": 17,
+    "minutes": 24,
+    "total_seconds": 13973060.72
   },
   "top_processes": [
     {
       "user": "ubuntu",
       "cpu": "100",
       "mem": "0.0",
-      "command": "ps aux --sort=-%cpu --no-headers"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "33.7",
-      "mem": "0.7",
-      "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
+      "command": "[node /home/ubun]"
     },
     {
       "user": "ubuntu",
@@ -50,9 +44,15 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "15.0",
-      "mem": "0.1",
-      "command": "python3 scripts/collect-vps.py"
+      "cpu": "14.4",
+      "mem": "0.7",
+      "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "14.2",
+      "mem": "0.0",
+      "command": "python3 /home/ubuntu/personal-dashboard/scripts/co"
     },
     {
       "user": "ubuntu",
