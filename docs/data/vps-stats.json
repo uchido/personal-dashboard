@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-08T06:00:30+0000",
+  "timestamp": "2026-12-08T06:31:34+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 76.2,
+    "percent": 100.0,
     "cores": 2,
     "load_avg": [
-      3.64,
-      3.03,
-      3.09
+      6.36,
+      3.49,
+      3.17
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 1.4,
-    "available": 4.4,
-    "used": 7.2,
-    "percent": 62.1
+    "free": 0.8,
+    "available": 4.2,
+    "used": 7.4,
+    "percent": 63.8
   },
   "disk": {
     "total": "193G",
@@ -26,10 +26,28 @@
   "uptime": {
     "days": 161,
     "hours": 18,
-    "minutes": 26,
-    "total_seconds": 13976777.96
+    "minutes": 57,
+    "total_seconds": 13978641.37
   },
   "top_processes": [
+    {
+      "user": "ubuntu",
+      "cpu": "50.0",
+      "mem": "0.2",
+      "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
+    },
+    {
+      "user": "root",
+      "cpu": "37.0",
+      "mem": "0.3",
+      "command": "/opt/unified-monitoring-agent/embedded/bin/ruby -E"
+    },
+    {
+      "user": "root",
+      "cpu": "34.6",
+      "mem": "0.4",
+      "command": "/opt/unified-monitoring-agent/embedded/bin/ruby /o"
+    },
     {
       "user": "ubuntu",
       "cpu": "30.4",
@@ -37,28 +55,10 @@
       "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
     },
     {
-      "user": "ubuntu",
-      "cpu": "23.5",
-      "mem": "0.7",
-      "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "17.3",
-      "mem": "0.1",
-      "command": "python3 scripts/collect-vps.py"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "10.5",
-      "mem": "0.4",
-      "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "5.7",
-      "mem": "0.7",
-      "command": "PM2 v7.0.1: God Daemon (/home/ubuntu/.pm2)"
+      "user": "root",
+      "cpu": "19.4",
+      "mem": "0.3",
+      "command": "/opt/unified-monitoring-agent/embedded/bin/ruby /o"
     }
   ]
 }
