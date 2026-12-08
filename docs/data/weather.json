@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-08T15:18:31+0000",
+  "timestamp": "2026-12-08T15:49:31+0000",
   "locations": [
     {
       "name": "Palu",
       "location": "Lolu",
       "region": "Central Sulawesi",
       "country": "Indonesia",
-      "temp_c": "27",
-      "feels_like_c": "30",
-      "humidity": "85",
-      "wind_speed_kmh": "6",
-      "wind_dir": "ESE",
+      "temp_c": "26",
+      "feels_like_c": "29",
+      "humidity": "86",
+      "wind_speed_kmh": "9",
+      "wind_dir": "SE",
       "visibility_km": "10",
       "pressure_mb": "1011",
       "condition": "Cloudy ",
@@ -27,17 +27,17 @@
         },
         {
           "date": "2026-12-09",
-          "max_temp": "31",
+          "max_temp": "32",
           "min_temp": "26",
-          "condition": "Overcast ",
+          "condition": "Cloudy ",
           "sunrise": "05:48 AM",
           "sunset": "05:58 PM"
         },
         {
           "date": "2026-12-10",
-          "max_temp": "31",
+          "max_temp": "32",
           "min_temp": "25",
-          "condition": "Patchy rain nearby",
+          "condition": "Overcast ",
           "sunrise": "05:48 AM",
           "sunset": "05:58 PM"
         }
@@ -52,11 +52,11 @@
       "feels_like_c": "30",
       "humidity": "93",
       "wind_speed_kmh": "4",
-      "wind_dir": "SW",
+      "wind_dir": "WSW",
       "visibility_km": "10",
-      "pressure_mb": "1011",
-      "condition": "Light rain shower",
-      "condition_code": "353",
+      "pressure_mb": "1012",
+      "condition": "Patchy rain nearby",
+      "condition_code": "176",
       "uv_index": "0",
       "forecast": [
         {
@@ -71,7 +71,7 @@
           "date": "2026-12-09",
           "max_temp": "31",
           "min_temp": "25",
-          "condition": "Patchy rain nearby",
+          "condition": "Overcast ",
           "sunrise": "05:14 AM",
           "sunset": "05:48 PM"
         },
@@ -79,7 +79,7 @@
           "date": "2026-12-10",
           "max_temp": "30",
           "min_temp": "24",
-          "condition": "Mist",
+          "condition": "Patchy rain nearby",
           "sunrise": "05:14 AM",
           "sunset": "05:48 PM"
         }
