@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T15:21:30+0000",
+  "timestamp": "2026-12-10T15:52:30+0000",
   "locations": [
     {
       "name": "Palu",
@@ -8,11 +8,11 @@
       "country": "Indonesia",
       "temp_c": "27",
       "feels_like_c": "30",
-      "humidity": "85",
-      "wind_speed_kmh": "5",
-      "wind_dir": "ESE",
+      "humidity": "86",
+      "wind_speed_kmh": "6",
+      "wind_dir": "SE",
       "visibility_km": "10",
-      "pressure_mb": "1010",
+      "pressure_mb": "1011",
       "condition": "Light rain shower",
       "condition_code": "353",
       "uv_index": "0",
@@ -27,17 +27,17 @@
         },
         {
           "date": "2026-12-11",
-          "max_temp": "33",
-          "min_temp": "26",
-          "condition": "Overcast ",
+          "max_temp": "32",
+          "min_temp": "25",
+          "condition": "Light rain shower",
           "sunrise": "05:49 AM",
           "sunset": "05:59 PM"
         },
         {
           "date": "2026-12-12",
           "max_temp": "32",
-          "min_temp": "25",
-          "condition": "Patchy rain nearby",
+          "min_temp": "26",
+          "condition": "Cloudy ",
           "sunrise": "05:49 AM",
           "sunset": "05:59 PM"
         }
@@ -48,15 +48,15 @@
       "location": "Joho",
       "region": "Daerah Istimewa Yogyakarta",
       "country": "Indonesia",
-      "temp_c": "25",
-      "feels_like_c": "31",
-      "humidity": "94",
+      "temp_c": "24",
+      "feels_like_c": "30",
+      "humidity": "95",
       "wind_speed_kmh": "4",
-      "wind_dir": "E",
+      "wind_dir": "NW",
       "visibility_km": "10",
-      "pressure_mb": "1011",
-      "condition": "Light rain shower",
-      "condition_code": "353",
+      "pressure_mb": "1012",
+      "condition": "Patchy rain nearby",
+      "condition_code": "176",
       "uv_index": "0",
       "forecast": [
         {
@@ -71,7 +71,7 @@
           "date": "2026-12-11",
           "max_temp": "30",
           "min_temp": "24",
-          "condition": "Light drizzle",
+          "condition": "Mist",
           "sunrise": "05:14 AM",
           "sunset": "05:49 PM"
         },
@@ -79,7 +79,7 @@
           "date": "2026-12-12",
           "max_temp": "30",
           "min_temp": "24",
-          "condition": "Overcast ",
+          "condition": "Cloudy ",
           "sunrise": "05:15 AM",
           "sunset": "05:49 PM"
         }
