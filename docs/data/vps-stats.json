@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-10T02:26:30+0000",
+  "timestamp": "2026-12-10T02:57:32+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 90.0,
+    "percent": 100.0,
     "cores": 2,
     "load_avg": [
-      4.48,
-      4.57,
-      4.34
+      4.87,
+      5.5,
+      5.65
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 1.4,
-    "available": 5.1,
-    "used": 6.5,
-    "percent": 56.0
+    "free": 1.6,
+    "available": 5.6,
+    "used": 6.0,
+    "percent": 51.7
   },
   "disk": {
     "total": "193G",
@@ -25,11 +25,23 @@
   },
   "uptime": {
     "days": 163,
-    "hours": 14,
-    "minutes": 52,
-    "total_seconds": 14136737.51
+    "hours": 15,
+    "minutes": 23,
+    "total_seconds": 14138599.79
   },
   "top_processes": [
+    {
+      "user": "ubuntu",
+      "cpu": "100",
+      "mem": "0.0",
+      "command": "ps aux --sort=-%cpu --no-headers"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "44.4",
+      "mem": "0.4",
+      "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
+    },
     {
       "user": "ubuntu",
       "cpu": "30.5",
@@ -38,27 +50,15 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "24.0",
+      "cpu": "23.6",
+      "mem": "0.0",
+      "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "18.3",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "20.1",
-      "mem": "5.2",
-      "command": "opencode run You are cloning an Awwwards Site of t"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "12.0",
-      "mem": "0.1",
-      "command": "python3 scripts/collect-vps.py"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "10.5",
-      "mem": "0.4",
-      "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
     }
   ]
 }
