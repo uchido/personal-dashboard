@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-12T15:24:28+0000",
+  "timestamp": "2026-12-12T15:55:28+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 76.2,
+    "percent": 71.4,
     "cores": 2,
     "load_avg": [
-      2.09,
-      2.81,
-      3.05
+      3.29,
+      3.05,
+      2.99
     ]
   },
   "memory": {
@@ -25,14 +25,26 @@
   },
   "uptime": {
     "days": 166,
-    "hours": 3,
-    "minutes": 50,
-    "total_seconds": 14356215.56
+    "hours": 4,
+    "minutes": 21,
+    "total_seconds": 14358075.47
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "34.0",
+      "cpu": "100",
+      "mem": "0.0",
+      "command": "ps aux --sort=-%cpu --no-headers"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "83.3",
+      "mem": "0.4",
+      "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "34.1",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
@@ -44,21 +56,9 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "18.7",
+      "cpu": "17.6",
       "mem": "0.1",
       "command": "python3 scripts/collect-vps.py"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "10.5",
-      "mem": "0.4",
-      "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "5.7",
-      "mem": "0.7",
-      "command": "PM2 v7.0.1: God Daemon (/home/ubuntu/.pm2)"
     }
   ]
 }
