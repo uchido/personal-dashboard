@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T20:03:31+0000",
+  "timestamp": "2026-12-12T20:34:30+0000",
   "locations": [
     {
       "name": "Palu",
@@ -7,14 +7,14 @@
       "region": "Central Sulawesi",
       "country": "Indonesia",
       "temp_c": "26",
-      "feels_like_c": "30",
-      "humidity": "85",
-      "wind_speed_kmh": "5",
+      "feels_like_c": "29",
+      "humidity": "83",
+      "wind_speed_kmh": "6",
       "wind_dir": "SE",
       "visibility_km": "10",
       "pressure_mb": "1009",
-      "condition": "Cloudy ",
-      "condition_code": "119",
+      "condition": "Partly Cloudy ",
+      "condition_code": "116",
       "uv_index": "0",
       "forecast": [
         {
@@ -48,15 +48,15 @@
       "location": "Joho",
       "region": "Daerah Istimewa Yogyakarta",
       "country": "Indonesia",
-      "temp_c": "25",
+      "temp_c": "24",
       "feels_like_c": "30",
       "humidity": "92",
       "wind_speed_kmh": "4",
       "wind_dir": "W",
       "visibility_km": "10",
-      "pressure_mb": "1010",
-      "condition": "Patchy rain nearby",
-      "condition_code": "176",
+      "pressure_mb": "1009",
+      "condition": "Light rain shower",
+      "condition_code": "353",
       "uv_index": "0",
       "forecast": [
         {
