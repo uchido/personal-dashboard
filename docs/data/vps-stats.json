@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-13T00:11:30+0000",
+  "timestamp": "2026-12-13T00:42:28+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 100.0,
+    "percent": 80.0,
     "cores": 2,
     "load_avg": [
-      4.81,
-      3.45,
-      3.08
+      4.87,
+      3.88,
+      3.4
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 1.2,
-    "available": 4.7,
-    "used": 6.9,
-    "percent": 59.5
+    "free": 2.0,
+    "available": 5.5,
+    "used": 6.1,
+    "percent": 52.6
   },
   "disk": {
     "total": "193G",
@@ -25,16 +25,22 @@
   },
   "uptime": {
     "days": 166,
-    "hours": 12,
-    "minutes": 37,
-    "total_seconds": 14387837.76
+    "hours": 13,
+    "minutes": 8,
+    "total_seconds": 14389695.98
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "88.8",
+      "cpu": "120",
       "mem": "0.4",
-      "command": "node /home/ubuntu/.npm-global/bin/9router"
+      "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "30.9",
+      "mem": "0.7",
+      "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
     {
       "user": "ubuntu",
@@ -44,13 +50,7 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "21.6",
-      "mem": "0.7",
-      "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "13.0",
+      "cpu": "18.7",
       "mem": "0.1",
       "command": "python3 scripts/collect-vps.py"
     },
