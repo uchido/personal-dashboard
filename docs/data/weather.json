@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T14:08:30+0000",
+  "timestamp": "2026-12-13T14:39:30+0000",
   "locations": [
     {
       "name": "Palu",
@@ -8,11 +8,11 @@
       "country": "Indonesia",
       "temp_c": "27",
       "feels_like_c": "31",
-      "humidity": "85",
+      "humidity": "88",
       "wind_speed_kmh": "4",
-      "wind_dir": "NNE",
+      "wind_dir": "SE",
       "visibility_km": "10",
-      "pressure_mb": "1009",
+      "pressure_mb": "1010",
       "condition": "Patchy rain nearby",
       "condition_code": "176",
       "uv_index": "0",
