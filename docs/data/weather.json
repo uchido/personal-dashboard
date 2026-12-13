@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T08:58:30+0000",
+  "timestamp": "2026-12-13T09:29:30+0000",
   "locations": [
     {
       "name": "Palu",
@@ -8,18 +8,18 @@
       "country": "Indonesia",
       "temp_c": "28",
       "feels_like_c": "33",
-      "humidity": "83",
-      "wind_speed_kmh": "10",
-      "wind_dir": "NW",
+      "humidity": "78",
+      "wind_speed_kmh": "4",
+      "wind_dir": "NNW",
       "visibility_km": "10",
-      "pressure_mb": "1008",
+      "pressure_mb": "1007",
       "condition": "Light rain shower",
       "condition_code": "353",
-      "uv_index": "8",
+      "uv_index": "1",
       "forecast": [
         {
           "date": "2026-12-13",
-          "max_temp": "33",
+          "max_temp": "32",
           "min_temp": "26",
           "condition": "Partly Cloudy ",
           "sunrise": "05:49 AM",
@@ -27,17 +27,17 @@
         },
         {
           "date": "2026-12-14",
-          "max_temp": "32",
+          "max_temp": "31",
           "min_temp": "26",
-          "condition": "Patchy rain nearby",
+          "condition": "Overcast ",
           "sunrise": "05:50 AM",
           "sunset": "06:00 PM"
         },
         {
           "date": "2026-12-15",
-          "max_temp": "31",
+          "max_temp": "32",
           "min_temp": "26",
-          "condition": "Light drizzle",
+          "condition": "Cloudy ",
           "sunrise": "05:50 AM",
           "sunset": "06:01 PM"
         }
@@ -48,16 +48,16 @@
       "location": "Joho",
       "region": "Daerah Istimewa Yogyakarta",
       "country": "Indonesia",
-      "temp_c": "28",
-      "feels_like_c": "31",
-      "humidity": "81",
-      "wind_speed_kmh": "8",
-      "wind_dir": "S",
+      "temp_c": "26",
+      "feels_like_c": "30",
+      "humidity": "86",
+      "wind_speed_kmh": "7",
+      "wind_dir": "SSW",
       "visibility_km": "10",
-      "pressure_mb": "1009",
+      "pressure_mb": "1008",
       "condition": "Light rain shower",
       "condition_code": "353",
-      "uv_index": "8",
+      "uv_index": "1",
       "forecast": [
         {
           "date": "2026-12-13",
@@ -71,15 +71,15 @@
           "date": "2026-12-14",
           "max_temp": "30",
           "min_temp": "24",
-          "condition": "Patchy rain nearby",
+          "condition": "Mist",
           "sunrise": "05:16 AM",
           "sunset": "05:50 PM"
         },
         {
           "date": "2026-12-15",
-          "max_temp": "30",
-          "min_temp": "24",
-          "condition": "Light rain shower",
+          "max_temp": "29",
+          "min_temp": "23",
+          "condition": "Light rain",
           "sunrise": "05:16 AM",
           "sunset": "05:51 PM"
         }
