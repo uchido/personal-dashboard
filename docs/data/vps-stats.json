@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-14T15:58:28+0000",
+  "timestamp": "2026-12-14T16:29:28+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 70.0,
+    "percent": 81.8,
     "cores": 2,
     "load_avg": [
-      3.54,
-      3.2,
-      3.13
+      2.52,
+      2.75,
+      2.94
     ]
   },
   "memory": {
@@ -26,21 +26,15 @@
   "uptime": {
     "days": 168,
     "hours": 4,
-    "minutes": 24,
-    "total_seconds": 14531055.91
+    "minutes": 55,
+    "total_seconds": 14532915.77
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "120",
+      "cpu": "66.6",
       "mem": "0.4",
       "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "100",
-      "mem": "0.0",
-      "command": "ps aux --sort=-%cpu --no-headers"
     },
     {
       "user": "ubuntu",
@@ -56,9 +50,15 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "19.0",
+      "cpu": "17.6",
       "mem": "0.1",
       "command": "python3 scripts/collect-vps.py"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "10.5",
+      "mem": "0.4",
+      "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
     }
   ]
 }
