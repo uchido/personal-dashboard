@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-12-15T03:51:30+0000",
+  "timestamp": "2026-12-15T04:22:31+0000",
   "locations": [
     {
       "name": "Palu",
       "location": "Lolu",
       "region": "Central Sulawesi",
       "country": "Indonesia",
-      "temp_c": "30",
-      "feels_like_c": "34",
-      "humidity": "64",
-      "wind_speed_kmh": "4",
-      "wind_dir": "ENE",
+      "temp_c": "32",
+      "feels_like_c": "37",
+      "humidity": "58",
+      "wind_speed_kmh": "10",
+      "wind_dir": "NW",
       "visibility_km": "10",
-      "pressure_mb": "1011",
+      "pressure_mb": "1009",
       "condition": "Patchy rain nearby",
       "condition_code": "176",
-      "uv_index": "5",
+      "uv_index": "13",
       "forecast": [
         {
           "date": "2026-12-15",
-          "max_temp": "32",
+          "max_temp": "33",
           "min_temp": "26",
           "condition": "Patchy rain nearby",
           "sunrise": "05:50 AM",
@@ -29,14 +29,14 @@
           "date": "2026-12-16",
           "max_temp": "32",
           "min_temp": "26",
-          "condition": "Cloudy ",
+          "condition": "Overcast ",
           "sunrise": "05:51 AM",
           "sunset": "06:01 PM"
         },
         {
           "date": "2026-12-17",
           "max_temp": "31",
-          "min_temp": "26",
+          "min_temp": "25",
           "condition": "Overcast ",
           "sunrise": "05:51 AM",
           "sunset": "06:02 PM"
