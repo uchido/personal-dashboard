@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T09:04:32+0000",
+  "timestamp": "2026-12-17T09:35:32+0000",
   "articles": [
     {
       "title": "Poundland saved in last-minute rescue deal",
@@ -12,7 +12,7 @@
     {
       "title": "Trump vetoes Epstein files bill minutes before deadline",
       "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 08:39:29 GMT",
+      "published": "Thu, 17 Dec 2026 09:31:08 GMT",
       "description": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
       "source": "BBC News",
       "category": "Global"
@@ -34,34 +34,7 @@
       "category": "Global"
     },
     {
-      "title": "Menko AHY siapkan Perpres KRESNA agar proyek sesuai tata ruang",
-      "link": "https://www.antaranews.com/berita/5925689/menko-ahy-siapkan-perpres-kresna-agar-proyek-sesuai-tata-ruang",
-      "published": "Thu, 17 Dec 2026 16:02:12 +0700",
-      "description": "Menteri Koordinator (Menko) Bidang Infrastruktur dan Pembangunan Kewilayahan (IPK) Agus Harimurti Yudhoyono (AHY) ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "18 jenazah ledakan tambang di India dievakuasi, puluhan masih terjebak",
-      "link": "https://www.antaranews.com/video/5925677/18-jenazah-ledakan-tambang-di-india-dievakuasi-puluhan-masih-terjebak",
-      "published": "Thu, 17 Dec 2026 16:02:04 +0700",
-      "description": "ANTARA - Seluruh 18 jenazah korban ledakan tambang batu bara Chinakuri No. 3 di Benggala Barat, India, telah berhasil ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "Wapres Andi Amran Sulaiman terima kunjungan Ketua NPC China di Istana Wakil Presiden",
-      "link": "https://www.antaranews.com/foto/5925686/wapres-andi-amran-sulaiman-terima-kunjungan-ketua-npc-china-di-istana-wakil-presiden",
-      "published": "Thu, 17 Dec 2026 16:01:10 +0700",
-      "description": "Wakil Presiden Andi Amran Sulaiman (kedua kiri) dan Ketua Komite Tetap Kongres Rakyat Nasional (NPC) China Zhao Leji ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "1,46 juta kendaraan tinggalkan Jakarta via Tol Trans Jawa libur Nataru",
-      "link": "https://www.antaranews.com/berita/5925683/146-juta-kendaraan-tinggalkan-jakarta-via-tol-trans-jawa-libur-nataru",
-      "published": "Thu, 17 Dec 2026 16:00:24 +0700",
-      "description": "PT&nbsp;Jasamarga Transjawa Tol (JTT) menyebut sebanyak 1,46 juta kendaraan diproyeksikan meninggalkan Jakarta melalui ...",
+      "error": "no element found: line 658, column 38",
       "source": "Antara News",
       "category": "Indonesia"
     }
