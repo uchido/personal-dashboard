@@ -1,14 +1,6 @@
 {
-  "timestamp": "2026-12-17T05:58:32+0000",
+  "timestamp": "2026-12-17T06:29:32+0000",
   "articles": [
-    {
-      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-      "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 22:31:12 GMT",
-      "description": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
-      "source": "BBC News",
-      "category": "Global"
-    },
     {
       "title": "UK to have warmest year ever in 2026, Met Office says",
       "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
@@ -18,10 +10,10 @@
       "category": "Global"
     },
     {
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 00:59:09 GMT",
-      "description": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 06:10:50 GMT",
+      "description": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
       "source": "BBC News",
       "category": "Global"
     },
@@ -34,34 +26,42 @@
       "category": "Global"
     },
     {
-      "title": "PANDI percepat digitalisasi Aksara Nusantara, didukung Kemenko PMK",
-      "link": "https://www.antaranews.com/berita/5925254/pandi-percepat-digitalisasi-aksara-nusantara-didukung-kemenko-pmk",
-      "published": "Thu, 17 Dec 2026 12:57:00 +0700",
-      "description": "Pengelola Nama Domain Internet Indonesia (PANDI) mempercepat upaya digitalisasi Aksara Nusantara melalui standardisasi ...",
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:07:29 GMT",
+      "description": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "source": "BBC News",
+      "category": "Global"
+    },
+    {
+      "title": "Doncic pecahkan rekor Kobe, Lakers kalahkan Timberwolves 121-118",
+      "link": "https://www.antaranews.com/berita/5925326/doncic-pecahkan-rekor-kobe-lakers-kalahkan-timberwolves-121-118",
+      "published": "Thu, 17 Dec 2026 13:24:34 +0700",
+      "description": "Los Angeles Lakers mengalahkan Minnesota Timberwolves 121-118 di Target Center, Minneapolis, Rabu (waktu setempat), ...",
       "source": "Antara News",
       "category": "Indonesia"
     },
     {
-      "title": "Bahlil ke Tokyo Dorong Percepatan FID Masela, Proyek Rp385 Triliun Siap Buka 12.000 Lapangan Kerja",
-      "link": "https://www.antaranews.com/berita/5925248/bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp385-triliun-siap-buka-12000-lapangan-kerja",
-      "published": "Thu, 17 Dec 2026 12:54:02 +0700",
-      "description": "Menteri Koordinator Bidang Hilirisasi dan Energi sekaligus Menteri Energi dan Sumber Daya Mineral (ESDM) Bahlil ...",
+      "title": "Meta hadirkan fitur pembuat gambar dan video ke AI Muse",
+      "link": "https://www.antaranews.com/berita/5925323/meta-hadirkan-fitur-pembuat-gambar-dan-video-ke-ai-muse",
+      "published": "Thu, 17 Dec 2026 13:24:25 +0700",
+      "description": "Meta menghadirkan fitur pembuatan gambar dan video untuk asisten kecerdasan buatan (AI) besutannya, Muse, melalui dua ...",
       "source": "Antara News",
       "category": "Indonesia"
     },
     {
-      "title": "DPR sebut tak ada kekuasaan di atas hukum saat singgung penyadapan",
-      "link": "https://www.antaranews.com/berita/5925245/dpr-sebut-tak-ada-kekuasaan-di-atas-hukum-saat-singgung-penyadapan",
-      "published": "Thu, 17 Dec 2026 12:51:29 +0700",
-      "description": "Wakil Ketua DPR RI Cucun Ahmad Syamsurijal mengatakan bahwa tidak ada kekuasaan yang di atas hukum, saat menyinggung ...",
+      "title": "Kemenhaj gelar manasik haji akbar di GBK 6 Januari 2027",
+      "link": "https://www.antaranews.com/berita/5925320/kemenhaj-gelar-manasik-haji-akbar-di-gbk-6-januari-2027",
+      "published": "Thu, 17 Dec 2026 13:20:53 +0700",
+      "description": "Kementerian Haji dan Umrah berencana menggelar manasik haji akbar bagi jamaah calon haji di wilayah Jakarta, Bogor, ...",
       "source": "Antara News",
       "category": "Indonesia"
     },
     {
-      "title": "KPK dalami unit usaha Bakrieland Development terkait sawah dilindungi",
-      "link": "https://www.antaranews.com/berita/5925242/kpk-dalami-unit-usaha-bakrieland-development-terkait-sawah-dilindungi",
-      "published": "Thu, 17 Dec 2026 12:50:38 +0700",
-      "description": "Komisi Pemberantasan Korupsi (KPK) mendalami unit usaha PT Bakrieland Development, yakni PT Bahana Sukma Sejahtera, ...",
+      "title": "Kemenkum luncurkan SIPUTRI pantau tindak lanjut putusan MK dan MA",
+      "link": "https://www.antaranews.com/berita/5925317/kemenkum-luncurkan-siputri-pantau-tindak-lanjut-putusan-mk-dan-ma",
+      "published": "Thu, 17 Dec 2026 13:19:40 +0700",
+      "description": "Kementerian Hukum (Kemenkum) meluncurkan aplikasi Sistem Internalisasi Putusan Mahkamah Konstitusi (MK) dan Mahkamah ...",
       "source": "Antara News",
       "category": "Indonesia"
     }
