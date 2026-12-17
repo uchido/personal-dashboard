@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-17T11:08:28+0000",
+  "timestamp": "2026-12-17T11:39:28+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 75.5,
+    "percent": 76.5,
     "cores": 2,
     "load_avg": [
-      3.41,
-      3.47,
-      3.3
+      3.9,
+      3.37,
+      3.32
     ]
   },
   "memory": {
@@ -24,10 +24,10 @@
     "percent": "45%"
   },
   "uptime": {
-    "days": 170,
-    "hours": 23,
-    "minutes": 34,
-    "total_seconds": 14772857.83
+    "days": 171,
+    "hours": 0,
+    "minutes": 5,
+    "total_seconds": 14774717.83
   },
   "top_processes": [
     {
@@ -38,7 +38,7 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "21.4",
+      "cpu": "21.2",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
