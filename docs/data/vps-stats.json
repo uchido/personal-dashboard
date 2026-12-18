@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-18T16:04:28+0000",
+  "timestamp": "2026-12-18T16:35:27+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 77.0,
+    "percent": 76.5,
     "cores": 2,
     "load_avg": [
-      2.37,
-      2.7,
-      2.91
+      3.11,
+      2.83,
+      2.84
     ]
   },
   "memory": {
@@ -25,14 +25,14 @@
   },
   "uptime": {
     "days": 172,
-    "hours": 4,
-    "minutes": 30,
-    "total_seconds": 14877017.54
+    "hours": 5,
+    "minutes": 1,
+    "total_seconds": 14878877.02
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "100",
+      "cpu": "50.0",
       "mem": "0.3",
       "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
     },
@@ -44,7 +44,7 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "21.9",
+      "cpu": "23.3",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
