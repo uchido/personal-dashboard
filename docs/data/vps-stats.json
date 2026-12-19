@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-19T21:31:28+0000",
+  "timestamp": "2026-12-19T22:02:28+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 76.9,
+    "percent": 75.8,
     "cores": 2,
     "load_avg": [
-      3.67,
-      3.3,
-      3.12
+      2.07,
+      2.66,
+      2.86
     ]
   },
   "memory": {
@@ -25,9 +25,9 @@
   },
   "uptime": {
     "days": 173,
-    "hours": 9,
-    "minutes": 57,
-    "total_seconds": 14983037.53
+    "hours": 10,
+    "minutes": 28,
+    "total_seconds": 14984897.56
   },
   "top_processes": [
     {
