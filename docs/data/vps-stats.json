@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-20T02:10:32+0000",
+  "timestamp": "2026-12-20T02:41:32+0000",
   "hostname": "aldovnic",
   "cpu": {
     "percent": 99.5,
     "cores": 2,
     "load_avg": [
-      6.6,
-      5.24,
-      4.38
+      5.87,
+      4.61,
+      4.5
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 0.6,
-    "available": 4.5,
-    "used": 7.1,
-    "percent": 61.2
+    "free": 0.3,
+    "available": 3.7,
+    "used": 7.9,
+    "percent": 68.1
   },
   "disk": {
     "total": "193G",
@@ -25,9 +25,9 @@
   },
   "uptime": {
     "days": 173,
-    "hours": 14,
-    "minutes": 36,
-    "total_seconds": 14999781.76
+    "hours": 15,
+    "minutes": 7,
+    "total_seconds": 15001642.29
   },
   "top_processes": [
     {
@@ -38,13 +38,13 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "18.7",
-      "mem": "5.7",
+      "cpu": "19.8",
+      "mem": "5.2",
       "command": "opencode run You are cloning an Awwwards Site of t"
     },
     {
       "user": "ubuntu",
-      "cpu": "14.1",
+      "cpu": "14.6",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
