@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-21T21:34:28+0000",
+  "timestamp": "2026-12-21T22:05:29+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 78.5,
+    "percent": 75.8,
     "cores": 2,
     "load_avg": [
-      2.44,
-      2.9,
-      2.95
+      3.34,
+      3.11,
+      3.02
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 1.9,
+    "free": 2.6,
     "available": 5.3,
     "used": 6.3,
     "percent": 54.3
@@ -20,19 +20,19 @@
   "disk": {
     "total": "193G",
     "used": "87G",
-    "available": "107G",
-    "percent": "45%"
+    "available": "106G",
+    "percent": "46%"
   },
   "uptime": {
     "days": 175,
     "hours": 10,
-    "minutes": 0,
-    "total_seconds": 15156017.83
+    "minutes": 31,
+    "total_seconds": 15157879.19
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "125",
+      "cpu": "100",
       "mem": "0.3",
       "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
     },
