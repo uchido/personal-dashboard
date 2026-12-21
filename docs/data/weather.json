@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T16:24:31+0000",
+  "timestamp": "2026-12-21T16:55:33+0000",
   "locations": [
     {
       "name": "Palu",
@@ -7,38 +7,38 @@
       "region": "Central Sulawesi",
       "country": "Indonesia",
       "temp_c": "27",
-      "feels_like_c": "31",
-      "humidity": "88",
+      "feels_like_c": "30",
+      "humidity": "89",
       "wind_speed_kmh": "4",
-      "wind_dir": "SE",
+      "wind_dir": "SSE",
       "visibility_km": "10",
-      "pressure_mb": "1010",
+      "pressure_mb": "1009",
       "condition": "Patchy rain nearby",
       "condition_code": "176",
       "uv_index": "0",
       "forecast": [
         {
-          "date": "2026-12-21",
-          "max_temp": "31",
-          "min_temp": "26",
-          "condition": "Patchy rain nearby",
-          "sunrise": "05:53 AM",
-          "sunset": "06:04 PM"
-        },
-        {
           "date": "2026-12-22",
           "max_temp": "32",
           "min_temp": "26",
-          "condition": "Overcast ",
+          "condition": "Patchy rain nearby",
           "sunrise": "05:54 AM",
           "sunset": "06:04 PM"
         },
         {
           "date": "2026-12-23",
-          "max_temp": "30",
-          "min_temp": "25",
-          "condition": "Patchy rain nearby",
+          "max_temp": "31",
+          "min_temp": "26",
+          "condition": "Cloudy ",
           "sunrise": "05:54 AM",
+          "sunset": "06:05 PM"
+        },
+        {
+          "date": "2026-12-24",
+          "max_temp": "30",
+          "min_temp": "26",
+          "condition": "Overcast ",
+          "sunrise": "05:55 AM",
           "sunset": "06:05 PM"
         }
       ]
