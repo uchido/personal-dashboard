@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T20:04:32+0000",
+  "timestamp": "2026-12-23T20:35:32+0000",
   "locations": [
     {
       "name": "Palu",
@@ -51,19 +51,19 @@
       "temp_c": "24",
       "feels_like_c": "28",
       "humidity": "96",
-      "wind_speed_kmh": "6",
-      "wind_dir": "WSW",
-      "visibility_km": "9",
-      "pressure_mb": "1011",
-      "condition": "Light rain",
-      "condition_code": "296",
+      "wind_speed_kmh": "5",
+      "wind_dir": "W",
+      "visibility_km": "2",
+      "pressure_mb": "1010",
+      "condition": "Mist",
+      "condition_code": "143",
       "uv_index": "0",
       "forecast": [
         {
           "date": "2026-12-24",
-          "max_temp": "29",
-          "min_temp": "23",
-          "condition": "Light rain shower",
+          "max_temp": "30",
+          "min_temp": "24",
+          "condition": "Mist",
           "sunrise": "05:20 AM",
           "sunset": "05:55 PM"
         },
@@ -71,15 +71,15 @@
           "date": "2026-12-25",
           "max_temp": "29",
           "min_temp": "23",
-          "condition": "Mist",
+          "condition": "Light drizzle",
           "sunrise": "05:21 AM",
           "sunset": "05:56 PM"
         },
         {
           "date": "2026-12-26",
-          "max_temp": "29",
+          "max_temp": "30",
           "min_temp": "23",
-          "condition": "Overcast ",
+          "condition": "Light drizzle",
           "sunrise": "05:21 AM",
           "sunset": "05:56 PM"
         }
