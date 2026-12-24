@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-24T01:45:29+0000",
+  "timestamp": "2026-12-24T02:16:29+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 77.8,
+    "percent": 91.7,
     "cores": 2,
     "load_avg": [
-      3.5,
-      3.3,
-      3.19
+      3.81,
+      4.58,
+      4.15
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 2.0,
-    "available": 5.2,
-    "used": 6.4,
-    "percent": 55.2
+    "free": 1.4,
+    "available": 4.7,
+    "used": 6.9,
+    "percent": 59.5
   },
   "disk": {
     "total": "193G",
@@ -26,16 +26,10 @@
   "uptime": {
     "days": 177,
     "hours": 14,
-    "minutes": 11,
-    "total_seconds": 15343878.81
+    "minutes": 42,
+    "total_seconds": 15345738.54
   },
   "top_processes": [
-    {
-      "user": "ubuntu",
-      "cpu": "150",
-      "mem": "0.3",
-      "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
-    },
     {
       "user": "ubuntu",
       "cpu": "30.6",
@@ -44,7 +38,13 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "18.0",
+      "cpu": "19.6",
+      "mem": "5.4",
+      "command": "opencode run You are cloning an Awwwards Site of t"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "19.2",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
