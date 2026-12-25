@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T12:22:32+0000",
+  "timestamp": "2026-12-25T12:53:31+0000",
   "locations": [
     {
       "name": "Palu",
@@ -48,15 +48,15 @@
       "location": "Joho",
       "region": "Daerah Istimewa Yogyakarta",
       "country": "Indonesia",
-      "temp_c": "26",
+      "temp_c": "25",
       "feels_like_c": "29",
-      "humidity": "87",
-      "wind_speed_kmh": "9",
+      "humidity": "94",
+      "wind_speed_kmh": "7",
       "wind_dir": "WSW",
-      "visibility_km": "10",
-      "pressure_mb": "1009",
-      "condition": "Light rain shower",
-      "condition_code": "353",
+      "visibility_km": "2",
+      "pressure_mb": "1011",
+      "condition": "Mist",
+      "condition_code": "143",
       "uv_index": "0",
       "forecast": [
         {
