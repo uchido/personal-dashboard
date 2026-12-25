@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-25T00:29:27+0000",
+  "timestamp": "2026-12-25T01:00:32+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 74.6,
+    "percent": 99.7,
     "cores": 2,
     "load_avg": [
-      2.76,
-      3.06,
-      3.28
+      4.72,
+      3.41,
+      3.2
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 2.0,
-    "available": 5.2,
-    "used": 6.4,
-    "percent": 55.2
+    "free": 1.8,
+    "available": 5.1,
+    "used": 6.5,
+    "percent": 56.0
   },
   "disk": {
     "total": "193G",
@@ -25,16 +25,22 @@
   },
   "uptime": {
     "days": 178,
-    "hours": 12,
-    "minutes": 55,
-    "total_seconds": 15425717.23
+    "hours": 13,
+    "minutes": 26,
+    "total_seconds": 15427581.4
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "120",
+      "cpu": "88.8",
       "mem": "0.4",
-      "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
+      "command": "node /home/ubuntu/.npm-global/bin/9router"
+    },
+    {
+      "user": "root",
+      "cpu": "39.7",
+      "mem": "0.4",
+      "command": "/opt/unified-monitoring-agent/embedded/bin/ruby /o"
     },
     {
       "user": "ubuntu",
@@ -44,21 +50,15 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "23.1",
+      "cpu": "14.6",
+      "mem": "0.6",
+      "command": "/usr/bin/node /home/ubuntu/.hermes/scripts/awwward"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "14.2",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "10.5",
-      "mem": "0.4",
-      "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "5.6",
-      "mem": "0.7",
-      "command": "PM2 v7.0.1: God Daemon (/home/ubuntu/.pm2)"
     }
   ]
 }
