@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T17:32:32+0000",
+  "timestamp": "2026-12-25T18:03:32+0000",
   "locations": [
     {
       "name": "Palu",
@@ -49,24 +49,16 @@
       "region": "Daerah Istimewa Yogyakarta",
       "country": "Indonesia",
       "temp_c": "24",
-      "feels_like_c": "28",
-      "humidity": "94",
+      "feels_like_c": "27",
+      "humidity": "95",
       "wind_speed_kmh": "9",
-      "wind_dir": "W",
-      "visibility_km": "10",
-      "pressure_mb": "1012",
-      "condition": "Light rain shower",
-      "condition_code": "353",
+      "wind_dir": "WNW",
+      "visibility_km": "9",
+      "pressure_mb": "1011",
+      "condition": "Light rain",
+      "condition_code": "296",
       "uv_index": "0",
       "forecast": [
-        {
-          "date": "2026-12-25",
-          "max_temp": "29",
-          "min_temp": "24",
-          "condition": "Patchy rain nearby",
-          "sunrise": "05:21 AM",
-          "sunset": "05:56 PM"
-        },
         {
           "date": "2026-12-26",
           "max_temp": "29",
@@ -78,6 +70,14 @@
         {
           "date": "2026-12-27",
           "max_temp": "30",
+          "min_temp": "24",
+          "condition": "Patchy rain nearby",
+          "sunrise": "05:22 AM",
+          "sunset": "05:57 PM"
+        },
+        {
+          "date": "2026-12-28",
+          "max_temp": "29",
           "min_temp": "24",
           "condition": "Patchy rain nearby",
           "sunrise": "05:22 AM",
