@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-12-25T02:33:34+0000",
+  "timestamp": "2026-12-25T03:04:32+0000",
   "locations": [
     {
       "name": "Palu",
-      "location": "Besusu",
+      "location": "Lolu",
       "region": "Central Sulawesi",
       "country": "Indonesia",
-      "temp_c": "27",
-      "feels_like_c": "30",
-      "humidity": "87",
-      "wind_speed_kmh": "5",
-      "wind_dir": "ESE",
+      "temp_c": "32",
+      "feels_like_c": "37",
+      "humidity": "59",
+      "wind_speed_kmh": "10",
+      "wind_dir": "NW",
       "visibility_km": "10",
-      "pressure_mb": "1012",
+      "pressure_mb": "1011",
       "condition": "Patchy rain nearby",
       "condition_code": "176",
-      "uv_index": "2",
+      "uv_index": "12",
       "forecast": [
         {
           "date": "2026-12-25",
-          "max_temp": "31",
+          "max_temp": "32",
           "min_temp": "26",
           "condition": "Patchy rain nearby",
           "sunrise": "05:55 AM",
@@ -35,9 +35,9 @@
         },
         {
           "date": "2026-12-27",
-          "max_temp": "30",
+          "max_temp": "31",
           "min_temp": "25",
-          "condition": "Patchy rain nearby",
+          "condition": "Light drizzle",
           "sunrise": "05:56 AM",
           "sunset": "06:07 PM"
         }
@@ -48,30 +48,30 @@
       "location": "Joho",
       "region": "Daerah Istimewa Yogyakarta",
       "country": "Indonesia",
-      "temp_c": "25",
-      "feels_like_c": "30",
-      "humidity": "89",
-      "wind_speed_kmh": "4",
-      "wind_dir": "WNW",
+      "temp_c": "28",
+      "feels_like_c": "32",
+      "humidity": "75",
+      "wind_speed_kmh": "8",
+      "wind_dir": "WSW",
       "visibility_km": "10",
       "pressure_mb": "1011",
       "condition": "Patchy rain nearby",
       "condition_code": "176",
-      "uv_index": "1",
+      "uv_index": "7",
       "forecast": [
         {
           "date": "2026-12-25",
-          "max_temp": "29",
-          "min_temp": "23",
+          "max_temp": "30",
+          "min_temp": "24",
           "condition": "Patchy rain nearby",
           "sunrise": "05:21 AM",
           "sunset": "05:56 PM"
         },
         {
           "date": "2026-12-26",
-          "max_temp": "30",
-          "min_temp": "23",
-          "condition": "Patchy rain nearby",
+          "max_temp": "29",
+          "min_temp": "24",
+          "condition": "Mist",
           "sunrise": "05:21 AM",
           "sunset": "05:56 PM"
         },
@@ -79,7 +79,7 @@
           "date": "2026-12-27",
           "max_temp": "29",
           "min_temp": "24",
-          "condition": "Overcast ",
+          "condition": "Patchy rain nearby",
           "sunrise": "05:22 AM",
           "sunset": "05:57 PM"
         }
