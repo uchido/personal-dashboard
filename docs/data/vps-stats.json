@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-26T02:50:33+0000",
+  "timestamp": "2026-12-26T03:21:28+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 99.8,
+    "percent": 75.8,
     "cores": 2,
     "load_avg": [
-      6.03,
-      5.09,
-      5.1
+      2.44,
+      2.83,
+      3.35
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 1.7,
-    "available": 4.8,
-    "used": 6.8,
-    "percent": 58.6
+    "free": 1.6,
+    "available": 5.2,
+    "used": 6.4,
+    "percent": 55.2
   },
   "disk": {
     "total": "193G",
@@ -26,21 +26,15 @@
   "uptime": {
     "days": 179,
     "hours": 15,
-    "minutes": 16,
-    "total_seconds": 15520583.1
+    "minutes": 47,
+    "total_seconds": 15522437.5
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "34.2",
-      "mem": "2.0",
-      "command": "opencode run You are cloning an Awwwards Site of t"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "33.3",
-      "mem": "0.3",
-      "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
+      "cpu": "133",
+      "mem": "0.4",
+      "command": "node /home/ubuntu/.npm-global/bin/9router"
     },
     {
       "user": "ubuntu",
@@ -50,15 +44,21 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "15.4",
+      "cpu": "22.0",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
     {
       "user": "ubuntu",
-      "cpu": "10.8",
-      "mem": "1.5",
-      "command": "/home/ubuntu/.cache/ms-playwright/chromium-1217/ch"
+      "cpu": "10.5",
+      "mem": "0.4",
+      "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "5.6",
+      "mem": "0.7",
+      "command": "PM2 v7.0.1: God Daemon (/home/ubuntu/.pm2)"
     }
   ]
 }
