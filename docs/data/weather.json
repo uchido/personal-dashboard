@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T18:06:33+0000",
+  "timestamp": "2026-12-27T18:37:32+0000",
   "locations": [
     {
       "name": "Palu",
@@ -8,23 +8,15 @@
       "country": "Indonesia",
       "temp_c": "26",
       "feels_like_c": "30",
-      "humidity": "89",
-      "wind_speed_kmh": "4",
+      "humidity": "88",
+      "wind_speed_kmh": "5",
       "wind_dir": "SE",
       "visibility_km": "10",
-      "pressure_mb": "1013",
-      "condition": "Overcast ",
-      "condition_code": "122",
+      "pressure_mb": "1012",
+      "condition": "Light rain shower",
+      "condition_code": "353",
       "uv_index": "0",
       "forecast": [
-        {
-          "date": "2026-12-27",
-          "max_temp": "31",
-          "min_temp": "26",
-          "condition": "Patchy rain nearby",
-          "sunrise": "05:56 AM",
-          "sunset": "06:07 PM"
-        },
         {
           "date": "2026-12-28",
           "max_temp": "31",
@@ -39,6 +31,14 @@
           "min_temp": "26",
           "condition": "Light rain shower",
           "sunrise": "05:57 AM",
+          "sunset": "06:08 PM"
+        },
+        {
+          "date": "2026-12-30",
+          "max_temp": "31",
+          "min_temp": "25",
+          "condition": "Overcast ",
+          "sunrise": "05:58 AM",
           "sunset": "06:08 PM"
         }
       ]
