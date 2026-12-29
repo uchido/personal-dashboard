@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T12:59:32+0000",
+  "timestamp": "2026-12-29T13:30:32+0000",
   "articles": [
     {
       "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
@@ -18,9 +18,9 @@
       "category": "Global"
     },
     {
-      "title": "Discounter retailer Poundstretcher on brink of administration",
+      "title": "Discount retailer Poundstretcher on brink of administration",
       "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 11:59:19 GMT",
+      "published": "Tue, 29 Dec 2026 13:21:02 GMT",
       "description": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
       "source": "BBC News",
       "category": "Global"
@@ -34,34 +34,7 @@
       "category": "Global"
     },
     {
-      "title": "Ratusan ARMY padati bioskop di Medan untuk saksikan konser BTS",
-      "link": "https://www.antaranews.com/berita/5941718/ratusan-army-padati-bioskop-di-medan-untuk-saksikan-konser-bts",
-      "published": "Tue, 29 Dec 2026 19:56:13 +0700",
-      "description": "Ratusan penggemar grup musik BTS atau ARMY memadati bioskop Cinepolis di Sun Plaza Medan, Sumatera Utara, untuk ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "Polisi ungkap peredaran sabu yang manfaatkan area musala di Cakung",
-      "link": "https://www.antaranews.com/berita/5941715/polisi-ungkap-peredaran-sabu-yang-manfaatkan-area-musala-di-cakung",
-      "published": "Tue, 29 Dec 2026 19:55:29 +0700",
-      "description": "Kepolisian Sektor (Polsek) Cakung mengungkap dugaan peredaran narkotika jenis sabu yang memanfaatkan area musala ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "Paket mainan anak ungkap peracikan vape etomidate di Aceh",
-      "link": "https://www.antaranews.com/berita/5941712/paket-mainan-anak-ungkap-peracikan-vape-etomidate-di-aceh",
-      "published": "Tue, 29 Dec 2026 19:55:24 +0700",
-      "description": "Tim gabungan Polres Lhokseumawe dan Bea Cukai mengungkap lokasi peracikan vape yang mengandung etomidate di Aceh serta ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "Jarak tak surutkan niat ARMY asal Garut ke Jakarta",
-      "link": "https://www.antaranews.com/berita/5941709/jarak-tak-surutkan-niat-army-asal-garut-ke-jakarta",
-      "published": "Tue, 29 Dec 2026 19:51:28 +0700",
-      "description": "Konser idol K-Pop BTS memasuki hari ketiga, salah seorang fan&nbsp;yang disapa ARMY yakni Bila Lestari asal Garut ...",
+      "error": "unclosed token: line 661, column 6",
       "source": "Antara News",
       "category": "Indonesia"
     }
