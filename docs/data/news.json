@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T02:08:38+0000",
+  "timestamp": "2026-12-29T02:39:43+0000",
   "articles": [
     {
       "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
@@ -34,34 +34,7 @@
       "category": "Global"
     },
     {
-      "title": "IHSG Selasa pagi dibuka melemah 0,12 persen ke level 5.167,49",
-      "link": "https://www.antaranews.com/berita/5940725/ihsg-selasa-pagi-dibuka-melemah-012-persen-ke-level-516749",
-      "published": "Tue, 29 Dec 2026 09:05:39 +0700",
-      "description": "Indeks Harga Saham Gabungan (IHSG) Bursa Efek Indonesia (BEI) pada Selasa pagi dibuka melemah 6,37 poin atau 0,12 ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "Hukum kemarin, KPK usut korupsi 27 pejabat hingga Dasco ke PN Surabaya",
-      "link": "https://www.antaranews.com/berita/5940722/hukum-kemarin-kpk-usut-korupsi-27-pejabat-hingga-dasco-ke-pn-surabaya",
-      "published": "Tue, 29 Dec 2026 09:03:10 +0700",
-      "description": "Berbagai peristiwa hukum kemarin yang menjadi sorotan, di antaranya KPK mengusut dugaan korupsi yang dilakukan 27 ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "Legislator: Konser BTS momentum jadikan budaya sebagai industri global",
-      "link": "https://www.antaranews.com/berita/5940719/legislator-konser-bts-momentum-jadikan-budaya-sebagai-industri-global",
-      "published": "Tue, 29 Dec 2026 09:01:14 +0700",
-      "description": "Anggota Komisi VII DPR RI Hendry Munief mengatakan fenomena konser K-Pop BTS di Tanah Air menjadi momentum bagi ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "Sekjen PBB kecam serangan AS ke Kuba, desak semua pihak menahan diri",
-      "link": "https://www.antaranews.com/berita/5940716/sekjen-pbb-kecam-serangan-as-ke-kuba-desak-semua-pihak-menahan-diri",
-      "published": "Tue, 29 Dec 2026 09:00:58 +0700",
-      "description": "Sekretaris Jenderal Perserikatan Bangsa-Bangsa (PBB) Antonio Guterres, Senin (28/12)&nbsp;mengecam serangan militer ...",
+      "error": "unclosed token: line 667, column 0",
       "source": "Antara News",
       "category": "Indonesia"
     }
