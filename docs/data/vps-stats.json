@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-30T02:56:29+0000",
+  "timestamp": "2026-12-30T03:27:28+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 75.2,
+    "percent": 94.7,
     "cores": 2,
     "load_avg": [
-      2.73,
-      3.69,
-      3.9
+      3.35,
+      3.13,
+      3.27
     ]
   },
   "memory": {
     "total": 11.6,
     "free": 1.4,
-    "available": 4.6,
-    "used": 7.0,
-    "percent": 60.3
+    "available": 5.1,
+    "used": 6.5,
+    "percent": 56.0
   },
   "disk": {
     "total": "193G",
@@ -26,13 +26,13 @@
   "uptime": {
     "days": 183,
     "hours": 15,
-    "minutes": 22,
-    "total_seconds": 15866538.81
+    "minutes": 53,
+    "total_seconds": 15868397.61
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "100",
+      "cpu": "60.0",
       "mem": "0.3",
       "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
     },
@@ -44,21 +44,21 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "21.7",
+      "cpu": "21.2",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "13.8",
-      "mem": "4.7",
-      "command": "opencode run You are cloning an Awwwards Site of t"
     },
     {
       "user": "ubuntu",
       "cpu": "10.5",
       "mem": "0.4",
       "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "5.6",
+      "mem": "0.7",
+      "command": "PM2 v7.0.1: God Daemon (/home/ubuntu/.pm2)"
     }
   ]
 }
