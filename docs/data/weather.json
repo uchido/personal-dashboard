@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-30T09:08:32+0000",
+  "timestamp": "2026-12-30T09:39:32+0000",
   "locations": [
     {
       "name": "Palu",
-      "location": "Mamara",
+      "location": "Lolu",
       "region": "Central Sulawesi",
       "country": "Indonesia",
-      "temp_c": "28",
-      "feels_like_c": "32",
-      "humidity": "86",
+      "temp_c": "27",
+      "feels_like_c": "30",
+      "humidity": "88",
       "wind_speed_kmh": "4",
-      "wind_dir": "NNW",
+      "wind_dir": "N",
       "visibility_km": "10",
       "pressure_mb": "1010",
       "condition": "Light rain shower",
       "condition_code": "353",
-      "uv_index": "5",
+      "uv_index": "0",
       "forecast": [
         {
           "date": "2026-12-30",
@@ -27,7 +27,7 @@
         },
         {
           "date": "2026-12-31",
-          "max_temp": "29",
+          "max_temp": "30",
           "min_temp": "25",
           "condition": "Mist",
           "sunrise": "05:58 AM",
@@ -37,7 +37,7 @@
           "date": "2027-01-01",
           "max_temp": "29",
           "min_temp": "26",
-          "condition": "Light rain shower",
+          "condition": "Patchy rain nearby",
           "sunrise": "05:59 AM",
           "sunset": "06:09 PM"
         }
