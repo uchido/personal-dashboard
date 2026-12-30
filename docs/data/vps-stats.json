@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-30T02:25:29+0000",
+  "timestamp": "2026-12-30T02:56:29+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 78.0,
+    "percent": 75.2,
     "cores": 2,
     "load_avg": [
-      2.74,
-      3.4,
-      3.74
+      2.73,
+      3.69,
+      3.9
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 0.9,
-    "available": 4.2,
-    "used": 7.4,
-    "percent": 63.8
+    "free": 1.4,
+    "available": 4.6,
+    "used": 7.0,
+    "percent": 60.3
   },
   "disk": {
     "total": "193G",
@@ -25,14 +25,14 @@
   },
   "uptime": {
     "days": 183,
-    "hours": 14,
-    "minutes": 51,
-    "total_seconds": 15864678.56
+    "hours": 15,
+    "minutes": 22,
+    "total_seconds": 15866538.81
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "200",
+      "cpu": "100",
       "mem": "0.3",
       "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
     },
@@ -44,14 +44,14 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "22.1",
+      "cpu": "21.7",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
     {
       "user": "ubuntu",
-      "cpu": "13.1",
-      "mem": "7.7",
+      "cpu": "13.8",
+      "mem": "4.7",
       "command": "opencode run You are cloning an Awwwards Site of t"
     },
     {
