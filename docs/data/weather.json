@@ -1,35 +1,27 @@
 {
-  "timestamp": "2026-12-31T15:37:32+0000",
+  "timestamp": "2026-12-31T16:08:32+0000",
   "locations": [
     {
       "name": "Palu",
-      "location": "Tanamodindi",
+      "location": "Lolu",
       "region": "Central Sulawesi",
       "country": "Indonesia",
       "temp_c": "26",
       "feels_like_c": "30",
-      "humidity": "89",
+      "humidity": "96",
       "wind_speed_kmh": "4",
       "wind_dir": "SE",
       "visibility_km": "10",
       "pressure_mb": "1011",
-      "condition": "Overcast ",
-      "condition_code": "122",
+      "condition": "Light rain shower",
+      "condition_code": "353",
       "uv_index": "0",
       "forecast": [
-        {
-          "date": "2026-12-31",
-          "max_temp": "29",
-          "min_temp": "25",
-          "condition": "Mist",
-          "sunrise": "05:58 AM",
-          "sunset": "06:08 PM"
-        },
         {
           "date": "2027-01-01",
           "max_temp": "29",
           "min_temp": "26",
-          "condition": "Light rain shower",
+          "condition": "Light rain",
           "sunrise": "05:59 AM",
           "sunset": "06:09 PM"
         },
@@ -37,9 +29,17 @@
           "date": "2027-01-02",
           "max_temp": "29",
           "min_temp": "25",
-          "condition": "Patchy rain nearby",
+          "condition": "Light drizzle",
           "sunrise": "05:59 AM",
           "sunset": "06:09 PM"
+        },
+        {
+          "date": "2027-01-03",
+          "max_temp": "29",
+          "min_temp": "25",
+          "condition": "Light drizzle",
+          "sunrise": "06:00 AM",
+          "sunset": "06:10 PM"
         }
       ]
     },
