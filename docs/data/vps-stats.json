@@ -1,18 +1,18 @@
 {
-  "timestamp": "2027-01-01T00:24:28+0000",
+  "timestamp": "2027-01-01T00:55:28+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 77.0,
+    "percent": 75.9,
     "cores": 2,
     "load_avg": [
-      3.78,
-      2.98,
-      2.97
+      2.4,
+      2.96,
+      3.14
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 1.7,
+    "free": 1.8,
     "available": 5.0,
     "used": 6.6,
     "percent": 56.9
@@ -25,11 +25,17 @@
   },
   "uptime": {
     "days": 185,
-    "hours": 12,
-    "minutes": 50,
-    "total_seconds": 16030217.41
+    "hours": 13,
+    "minutes": 21,
+    "total_seconds": 16032077.41
   },
   "top_processes": [
+    {
+      "user": "ubuntu",
+      "cpu": "50.0",
+      "mem": "0.2",
+      "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
+    },
     {
       "user": "ubuntu",
       "cpu": "30.6",
@@ -38,7 +44,7 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "22.1",
+      "cpu": "21.4",
       "mem": "0.7",
       "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
     },
@@ -53,12 +59,6 @@
       "cpu": "5.6",
       "mem": "0.7",
       "command": "PM2 v7.0.1: God Daemon (/home/ubuntu/.pm2)"
-    },
-    {
-      "user": "root",
-      "cpu": "2.5",
-      "mem": "12.0",
-      "command": "/usr/bin/dockerd -H fd:// --containerd=/run/contai"
     }
   ]
 }
