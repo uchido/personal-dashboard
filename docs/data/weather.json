@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T02:28:36+0000",
+  "timestamp": "2027-01-01T02:59:33+0000",
   "locations": [
     {
       "name": "Palu",
@@ -48,20 +48,20 @@
       "location": "Joho",
       "region": "Daerah Istimewa Yogyakarta",
       "country": "Indonesia",
-      "temp_c": "26",
-      "feels_like_c": "29",
-      "humidity": "83",
-      "wind_speed_kmh": "4",
+      "temp_c": "27",
+      "feels_like_c": "30",
+      "humidity": "77",
+      "wind_speed_kmh": "5",
       "wind_dir": "SW",
-      "visibility_km": "6",
-      "pressure_mb": "1012",
-      "condition": "Smoky haze",
-      "condition_code": "149",
-      "uv_index": "1",
+      "visibility_km": "10",
+      "pressure_mb": "1013",
+      "condition": "Patchy rain nearby",
+      "condition_code": "176",
+      "uv_index": "7",
       "forecast": [
         {
           "date": "2027-01-01",
-          "max_temp": "30",
+          "max_temp": "29",
           "min_temp": "24",
           "condition": "Light rain shower",
           "sunrise": "05:25 AM",
@@ -71,7 +71,7 @@
           "date": "2027-01-02",
           "max_temp": "29",
           "min_temp": "24",
-          "condition": "Patchy rain nearby",
+          "condition": "Overcast ",
           "sunrise": "05:25 AM",
           "sunset": "05:59 PM"
         },
@@ -79,7 +79,7 @@
           "date": "2027-01-03",
           "max_temp": "29",
           "min_temp": "24",
-          "condition": "Mist",
+          "condition": "Cloudy ",
           "sunrise": "05:26 AM",
           "sunset": "06:00 PM"
         }
