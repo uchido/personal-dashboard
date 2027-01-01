@@ -1,11 +1,19 @@
 {
-  "timestamp": "2027-01-01T11:15:33+0000",
+  "timestamp": "2027-01-01T11:46:32+0000",
   "articles": [
     {
       "title": "Energy bills rise for millions as price cap jumps by 26%",
       "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 01 Jan 2027 10:43:50 GMT",
       "description": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
+      "source": "BBC News",
+      "category": "Global"
+    },
+    {
+      "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 10:15:18 GMT",
+      "description": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.",
       "source": "BBC News",
       "category": "Global"
     },
@@ -18,14 +26,6 @@
       "category": "Global"
     },
     {
-      "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
-      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 10:15:18 GMT",
-      "description": "Drivers are being urged to consider whether their journeys are necessary before setting off.",
-      "source": "BBC News",
-      "category": "Global"
-    },
-    {
       "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 01 Jan 2027 10:41:37 GMT",
@@ -34,34 +34,34 @@
       "category": "Global"
     },
     {
-      "title": "Pemprov Papua Pegunungan dorong reboisasi kawasan hutan 8 kabupaten",
-      "link": "https://www.antaranews.com/berita/5946387/pemprov-papua-pegunungan-dorong-reboisasi-kawasan-hutan-8-kabupaten",
-      "published": "Fri, 01 Jan 2027 18:10:44 +0700",
-      "description": "Dinas Lingkungan Hidup, Kehutanan dan Pertanahan (DLHKP) Provinsi Papua Pegunungan&nbsp;mendorong program reboisasi ...",
+      "title": "Khofifah pastikan kawasan Jatim Park 3 Batu kembali normal usai banjir",
+      "link": "https://www.antaranews.com/video/5946403/khofifah-pastikan-kawasan-jatim-park-3-batu-kembali-normal-usai-banjir",
+      "published": "Fri, 01 Jan 2027 18:38:30 +0700",
+      "description": "ANTARA - &lrm;Khofifah pastikan kawasan Jatim Park 3 Batu kembali normal usai ...",
       "source": "Antara News",
       "category": "Indonesia"
     },
     {
-      "title": "Kabakom: Presiden Prabowo ajak masyarakat sambut 2027 dengan optimisme",
-      "link": "https://www.antaranews.com/berita/5946383/kabakom-presiden-prabowo-ajak-masyarakat-sambut-2027-dengan-optimisme",
-      "published": "Fri, 01 Jan 2027 18:06:40 +0700",
-      "description": "Kepala Badan Komunikasi Pemerintah (Kabakom) RI Syahganda Nainggolan menyampaikan Presiden Prabowo Subianto mengajak ...",
+      "title": "Jasa Marga-Basarnas jajaki integrasi pemantauan untuk tanggap darurat",
+      "link": "https://www.antaranews.com/berita/5946427/jasa-marga-basarnas-jajaki-integrasi-pemantauan-untuk-tanggap-darurat",
+      "published": "Fri, 01 Jan 2027 18:37:41 +0700",
+      "description": "PT Jasa Marga (Persero) Tbk dan Badan Nasional Pencarian dan Pertolongan (Basarnas) menjajaki integrasi sistem ...",
       "source": "Antara News",
       "category": "Indonesia"
     },
     {
-      "title": "BMKG tetapkan satu kabupaten berstatus awas hujan lebat di NTB",
-      "link": "https://www.antaranews.com/berita/5946379/bmkg-tetapkan-satu-kabupaten-berstatus-awas-hujan-lebat-di-ntb",
-      "published": "Fri, 01 Jan 2027 18:04:51 +0700",
-      "description": "Badan Meteorologi, Klimatologi&nbsp;dan Geofisika (BMKG) menetapkan Kabupaten Bima sebagai satu-satunya daerah ...",
+      "title": "Dokter ingatkan risiko cedera tren olahraga, imbau persiapan cukup",
+      "link": "https://www.antaranews.com/berita/5946423/dokter-ingatkan-risiko-cedera-tren-olahraga-imbau-persiapan-cukup",
+      "published": "Fri, 01 Jan 2027 18:34:44 +0700",
+      "description": "Dokter Spesialis Kedokteran Olahraga dr. Zeth Boroh, Sp.KO, Subsp. AL&nbsp;(K) mengingatkan masyarakat untuk mewaspadai ...",
       "source": "Antara News",
       "category": "Indonesia"
     },
     {
-      "title": "Bandara Syamsudin Noor layani 2,89 juta penumpang sepanjang 2026",
-      "link": "https://www.antaranews.com/berita/5946375/bandara-syamsudin-noor-layani-289-juta-penumpang-sepanjang-2026",
-      "published": "Fri, 01 Jan 2027 18:04:21 +0700",
-      "description": "PT Angkasa Pura Indonesia (Persero) atau InJourney Airports mencatat Bandara Internasional Syamsudin Noor Banjarmasin ...",
+      "title": "Tahun baru, Kabakom ajak warga saling jaga termasuk di ruang digital",
+      "link": "https://www.antaranews.com/berita/5946419/tahun-baru-kabakom-ajak-warga-saling-jaga-termasuk-di-ruang-digital",
+      "published": "Fri, 01 Jan 2027 18:30:43 +0700",
+      "description": "Kepala Badan Komunikasi Pemerintah (Kabakom) RI Syahganda Nainggolan mewakili lembaganya mengucapkan selamat Tahun Baru ...",
       "source": "Antara News",
       "category": "Indonesia"
     }
