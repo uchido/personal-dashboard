@@ -1,40 +1,40 @@
 {
-  "timestamp": "2027-01-02T02:14:30+0000",
+  "timestamp": "2027-01-02T02:45:33+0000",
   "hostname": "aldovnic",
   "cpu": {
-    "percent": 88.6,
+    "percent": 94.0,
     "cores": 2,
     "load_avg": [
-      4.36,
-      5.49,
-      4.52
+      6.08,
+      5.73,
+      4.99
     ]
   },
   "memory": {
     "total": 11.6,
-    "free": 1.0,
-    "available": 4.0,
-    "used": 7.6,
-    "percent": 65.5
+    "free": 0.4,
+    "available": 3.9,
+    "used": 7.7,
+    "percent": 66.4
   },
   "disk": {
     "total": "193G",
-    "used": "89G",
+    "used": "90G",
     "available": "104G",
     "percent": "47%"
   },
   "uptime": {
     "days": 186,
-    "hours": 14,
-    "minutes": 40,
-    "total_seconds": 16123220.17
+    "hours": 15,
+    "minutes": 11,
+    "total_seconds": 16125082.89
   },
   "top_processes": [
     {
       "user": "ubuntu",
-      "cpu": "42.8",
-      "mem": "0.3",
-      "command": "/usr/bin/node /home/ubuntu/.npm-global/lib/node_mo"
+      "cpu": "80.0",
+      "mem": "0.0",
+      "command": "[node /home/ubun] <defunct>"
     },
     {
       "user": "ubuntu",
@@ -44,21 +44,21 @@
     },
     {
       "user": "ubuntu",
-      "cpu": "20.2",
+      "cpu": "25.7",
+      "mem": "1.7",
+      "command": "/home/ubuntu/.cache/ms-playwright/chromium-1217/ch"
+    },
+    {
+      "user": "ubuntu",
+      "cpu": "22.8",
       "mem": "7.5",
       "command": "opencode run You are cloning an Awwwards Site of t"
     },
     {
       "user": "ubuntu",
-      "cpu": "18.6",
-      "mem": "0.7",
-      "command": "/home/ubuntu/.hermes/tools/python-3.14.9+20261021-"
-    },
-    {
-      "user": "ubuntu",
-      "cpu": "10.5",
-      "mem": "0.4",
-      "command": "/snap/chromium/3572/usr/lib/chromium-browser/chrom"
+      "cpu": "17.1",
+      "mem": "2.5",
+      "command": "/home/ubuntu/.cache/ms-playwright/chromium-1217/ch"
     }
   ]
 }
