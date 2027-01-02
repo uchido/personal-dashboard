@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T09:59:32+0000",
+  "timestamp": "2027-01-02T10:30:32+0000",
   "articles": [
     {
       "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
@@ -34,34 +34,7 @@
       "category": "Global"
     },
     {
-      "title": "PT JIEP perkuat transparansi perusahaan lewat layanan informasi publik",
-      "link": "https://www.antaranews.com/berita/5947363/pt-jiep-perkuat-transparansi-perusahaan-lewat-layanan-informasi-publik",
-      "published": "Sat, 02 Jan 2027 16:55:56 +0700",
-      "description": "PT Jakarta Industrial Estate Pulogadung (Perseroda) atau PT JIEP terus memperkuat transparansi perusahaan melalui ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "Bulog Jakarta Banten perkuat pasokan beras premium ke ritel modern",
-      "link": "https://www.antaranews.com/berita/5947359/bulog-jakarta-banten-perkuat-pasokan-beras-premium-ke-ritel-modern",
-      "published": "Sat, 02 Jan 2027 16:51:00 +0700",
-      "description": "Perum Badan Urusan Logistik (Bulog) Kantor Wilayah Jakarta dan Banten memperkuat distribusi beras premium ke sejumlah ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "Puluhan rumah di Rangkasbitung Lebak tergenang banjirhingga 40 cm",
-      "link": "https://www.antaranews.com/berita/5947355/puluhan-rumah-di-rangkasbitung-lebak-tergenang-banjirhingga-40-cm",
-      "published": "Sat, 02 Jan 2027 16:50:48 +0700",
-      "description": "Puluhan rumah di sejumlah lokasi Rangkasbitung, Kabupaten Lebak, Provinsi Banten, tergenang banjir dengan ketinggian ...",
-      "source": "Antara News",
-      "category": "Indonesia"
-    },
-    {
-      "title": "Cek sederet produk baru pertama Apple di 2027",
-      "link": "https://www.antaranews.com/berita/5947351/cek-sederet-produk-baru-pertama-apple-di-2027",
-      "published": "Sat, 02 Jan 2027 16:45:58 +0700",
-      "description": "Memasuki tahun yang baru, Apple sudah dipastikan akan merilis produk-produk baru dan tentunya tidak hanya ponsel pintar ...",
+      "error": "unclosed token: line 661, column 6",
       "source": "Antara News",
       "category": "Indonesia"
     }
